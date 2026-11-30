@@ -1,0 +1,51 @@
+{
+  "target": "prix_mad",
+  "unit": "MAD",
+  "num_cols": [
+    "surface_m2",
+    "chambres",
+    "age_annees",
+    "etage"
+  ],
+  "cat_cols": [
+    "quartier",
+    "ascenseur",
+    "parking"
+  ],
+  "categories": {
+    "quartier": [
+      "Ain Sebaa",
+      "Bourgogne",
+      "Californie",
+      "Hay Hassani",
+      "Maarif",
+      "Sidi Maarouf"
+    ],
+    "ascenseur": [
+      "Non",
+      "Oui"
+    ],
+    "parking": [
+      "Non",
+      "Oui"
+    ]
+  },
+  "bounds": {
+    "surface_m2": {
+      "min": 45.0,
+      "max": 180.0
+    },
+    "chambres": {
+      "min": 1.0,
+      "max": 5.0
+    },
+    "age_annees": {
+      "min": 0.0,
+      "max": 35.0
+    },
+    "etage": {
+      "min": 0.0,
+      "max": 8.0
+    }
+  }
+}
