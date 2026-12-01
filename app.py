@@ -5,7 +5,7 @@ import pandas as pd
 import streamlit as st
 
 st.set_page_config(
-    page_title="Estimation Prix Appartements - Casablanca",
+    page_title="CasaScope by Lamiaa",
     page_icon="🏠",
     layout="centered",
 )
