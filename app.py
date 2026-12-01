@@ -23,7 +23,7 @@ def load_artifacts():
   return model, meta
 
 
-st.title("🏠 Estimation du prix d'un appartement à Casablanca")
+st.title("🏠 CasaScope by Lamiaa")
 st.write(
     "Renseignez les caractéristiques du bien pour obtenir une estimation en"
     " dirhams (MAD)."
